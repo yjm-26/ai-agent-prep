@@ -3,7 +3,7 @@ __pycache__/
 *.pyc
 .idea/
 .env
-.idea/
+*.db
+students.json
 tool_call.json
 test.txt
-students.json
